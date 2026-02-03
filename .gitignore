@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.log
+.vscode/
+.idea/
+.env
+desktop.ini
+history.log
